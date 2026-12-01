@@ -14,7 +14,7 @@
 <meta property="og:description" content="作为 php core developer，我从事 php 语言的内核维护和开发工作有一段时间了。一直有很多想法和经验总是忘记。遂写一篇类似与小记的博客记录一下。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-07-30T19:56:20.827Z">
-<meta property="article:modified_time" content="2026-11-29T05:02:00.000Z">
+<meta property="article:modified_time" content="2026-12-01T06:54:00.000Z">
 <meta property="article:author" content="LamentXU">
 <meta property="article:tag" content="CTF, Web Security, PHP, Python, Writeup">
 <meta name="twitter:card" content="summary">
@@ -145,7 +145,7 @@
       
         <time datetime="2026-07-30T19:56:20.827Z" class="dt-published" itemprop="datePublished">2026-07-31</time>
         
-        (Updated: <time datetime="2026-11-29T05:02:00.000Z" class="dt-updated" itemprop="dateModified">2026-11-29</time>)
+        (Updated: <time datetime="2026-12-01T06:54:00.000Z" class="dt-updated" itemprop="dateModified">2026-12-01</time>)
         
       
     </div>
@@ -188,7 +188,7 @@
 </div>
 
 <h1 id="DONE"><a href="#DONE" class="headerlink" title="DONE"></a>DONE</h1><p>对于我在 php-src（php 内核）里做的所有贡献，可以在 <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commits?author=LamentXU123">commit list</a> 里找到。</p>
-<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-11-29 13:02 CST）</p>
+<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-01 14:54 CST）</p>
 <h2 id="PHP-8-7-x"><a href="#PHP-8-7-x" class="headerlink" title="PHP 8.7.x"></a>PHP 8.7.x</h2><h3 id="RFC"><a href="#RFC" class="headerlink" title="RFC"></a>RFC</h3><ul>
 <li><input checked="" disabled="" type="checkbox"> 使 <code>ini_get_all</code> 函数大小写不敏感 (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25448">PR #25448</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/case_insensitive_ini_get_all">RFC</a>)</li>
 <li><input checked="" disabled="" type="checkbox"> 添加 <code>IntlRelativeDateTimeFormatter</code> 类，方便用户在 PHP 里用国际化的方式表示相对时间。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23514">PR #23514</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/reldateformatter">RFC</a>)</li>
@@ -208,12 +208,14 @@
 <li><code>Transliterator::toRules()</code> (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/24384">PR #24384</a>)</li>
 <li><code>Collator::getRules()</code> (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25222">PR #25222</a>)</li>
 <li><code>Spoofchecker::getRestrictionLevel()</code> (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25422">PR #25422</a>)</li>
+<li><code>IntlNumberFormatter::toSkeleton()</code> (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25965">PR #25965</a>)</li>
 </ul>
 </li>
 </ul>
 <h3 id="Bug-修复"><a href="#Bug-修复" class="headerlink" title="Bug 修复"></a>Bug 修复</h3><ul>
 <li>ext&#x2F;intl 修复 <code>UConverter::setSubstChars()</code> 可能截断替换字符串长度的问题，现在会拒绝超过 127 字节的替换字符串。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25708">PR #25708</a>）</li>
 <li>ext&#x2F;standard 修复 <code>quoted_printable_decode()</code> 在输入包含 NUL 字节时提前截断、无法继续解码后续内容的问题。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/ba8c7aa4772fb9852c4b413cee55d30bc416c2c3">commit ba8c7aa</a>）</li>
+<li>ext&#x2F;standard 修复 <code>version_compare()</code> 对含 NUL 字节的版本字符串的处理，将 NUL 视为分隔符，并继续比较后续版本组件。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25241">PR #25241</a>）</li>
 <li>ext&#x2F;intl 让 <code>IntlChar::enumCharNames()</code> 在回调抛出异常时停止枚举并正确传播异常，之后仍可继续使用该 API。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23866">PR #23866</a>, <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/5dfd11b1b0de6d066868ea6384d42d1aacc3b93d">commit 5dfd11b</a>）</li>
 <li>Zend 修复 VM 生成器在关闭操作码特化时读取未定义变量的问题，并为 TAILCALL 模式下的未定义操作码生成正确的空处理器。（从 PHP 8.6 合并上来；<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25579">PR #25579</a>）</li>
 <li>ext&#x2F;fileinfo 修复 TrueType 字体在 magic 数据库更新后丢失 <code>font/ttf</code> MIME 类型和 <code>ttf/tte</code> 扩展名识别的问题，并去除普通字体描述中错误的 FontKit 标记。（从 PHP 8.6 合并上来；<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25063">PR #25063</a>）</li>
