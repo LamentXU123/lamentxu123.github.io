@@ -169,7 +169,7 @@
 <p>也许过了打新生赛的快乐阶段才算真正入门CTF吧</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -481,7 +481,7 @@
 <p>HAPPY XYCTF2024!</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -524,7 +524,7 @@
 <p>比完赛看官方的硬核解法无语了（菜就多练）</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -581,7 +581,7 @@
 <p>这个故事告诉我们：不要乱用意义不明的（尤其是被deprecated的）接口，攻击时着重看这些☆意义不明☆的接口没准能有收获</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -630,7 +630,7 @@
 <p>最终flag：vsctf{i_ran_out_of_flag_ideas_so_have_this_random_string_2CSJzbfeWqVBnwU5q8}</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -717,7 +717,7 @@
 <p><strong>FLAG{Dayum_this_is_secret_file}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -882,7 +882,7 @@
 <p><strong>DUCTF{D0n7_Us3_P4s5w0rds_1n_Gr0up_P0l1cy}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1169,7 +1169,7 @@
 <p><strong>OSCTF{Av0id_S1mpl3_P4ssw0rDs}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1221,7 +1221,7 @@
 <p><strong>DEAD{263f871e880e9dc7d2401000304fc60e98c7c588}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1328,7 +1328,7 @@
 <p><strong>CSCTF{d2426fb5-a93a-4cf2-b353-eac8e0e9cf94}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1468,7 +1468,7 @@
 <h1 id="写在后面"><a href="#写在后面" class="headerlink" title="写在后面"></a>写在后面</h1><p>这次虽然名次不是很理想，但依然是我印象里最好的一次CTF体验。主要是队友之间真正地开始有了合作，让我有了一种队伍的归属感。说句心里话，CTF作为小众爱好（大学学网安的不算），能找到如此志同道合的队友跟我一起做我喜欢做的事情，我是何其幸运啊。作为高中生，我只能CTF for fun，大部分国内的大赛我都不配参加。我能找到一群人陪我打国外的CTF，跟我交流技术，让我在孤独了几年的兴趣爱好上第一次有了同伴，即使菜我也很开心了（我菜，我队友全tql）。我发自内心地感谢我的队友们，谢谢你们给了我如此的幸福。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1590,7 +1590,7 @@
 <p>【XYCTF 2024】<a href="https://www.cnblogs.com/LAMENTXU/articles/18147817#1.5">我是一个复读机</a><br>【R3CTF 2024】<a href="https://www.cnblogs.com/LAMENTXU/articles/18243707">jinjaclub</a></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1671,7 +1671,7 @@
 <p>最近是又要写作业又要补习又要码博客又要腾时间CTF还要复习期中，国庆属于是拉满了</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1761,7 +1761,7 @@
 <p>包非预期的。还是希望直接SSTI出的硬核大佬别喷。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1879,7 +1879,7 @@
 <p><strong>ironCTF{4lways_b3_c4ar3ful_w1th_G1t!}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -1925,7 +1925,7 @@
 <p><strong>flag{7cla4fe8981e295a78508a49146340b9}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2008,7 +2008,7 @@
 <p><strong>hkcert24{yOu_c4n_wrlt3_unsp3clf13d_4t7rlbu73s_t0_th3_us3r_mOd3l}}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2050,7 +2050,7 @@
 <p><strong>INTIGRITI{h3y_y0u_c4n7_ch41n_7h053_vlun5_l1k3_7h47}</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2130,7 +2130,7 @@
 <p>加QQ要flag</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2233,7 +2233,7 @@
 <p>即可通过检测。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2393,7 +2393,7 @@
 <p>最后：出题人辛苦了</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2547,7 +2547,7 @@
 <p>能看到这里，辛苦你了~</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2728,7 +2728,7 @@
 <p><img src="/images/migrated/18705991/18.png"></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2835,7 +2835,7 @@
 <p><img src="/images/migrated/18799383/17.png"></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -2908,7 +2908,7 @@
 <p>取材自：<a href="https://github.com/gaogaotiantian/coredumpy/issues/59">https://github.com/gaogaotiantian/coredumpy/issues/59</a></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3011,7 +3011,7 @@
 <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">import re</span><br><span class="line"></span><br><span class="line">def replace_unquoted(text):</span><br><span class="line">    pattern = r&#x27;(\&#x27;.*?\&#x27;|\&quot;.*?\&quot;)|([oa])&#x27;</span><br><span class="line">    </span><br><span class="line">    def replacement(match):</span><br><span class="line">        if match.group(1):</span><br><span class="line">            return match.group(1)</span><br><span class="line">        else:</span><br><span class="line">            char = match.group(2)</span><br><span class="line">            replacements = &#123;</span><br><span class="line">                &#x27;o&#x27;: &#x27;%ba&#x27;,</span><br><span class="line">                &#x27;a&#x27;: &#x27;%aa&#x27;,</span><br><span class="line">            &#125;</span><br><span class="line">            return replacements.get(char, char)</span><br><span class="line">    </span><br><span class="line">    result = re.sub(pattern, replacement, text)</span><br><span class="line">    return result</span><br><span class="line"></span><br><span class="line">input_text = &#x27;&#x27; # payload</span><br><span class="line">output_text = replace_unquoted(input_text)</span><br><span class="line">print(&quot;处理后的字符串:&quot;, output_text)</span><br></pre></td></tr></table></figure>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3099,7 +3099,7 @@
 <p>后略。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3193,7 +3193,7 @@
 <p><img src="/images/migrated/18921150/08.png"></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3243,7 +3243,7 @@
 <p><img src="/images/migrated/19056516/06.png" alt="image"></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3584,7 +3584,7 @@
 <p><strong>Happy Hacking In XYCTF 2025！</strong></p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3727,7 +3727,7 @@
 <h1 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h1><p>好久没有打过这么好的一场比赛了。希望这种质量的比赛以后越来越多。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -3839,7 +3839,7 @@
 <p>热泪盈眶，不知所言。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -4134,7 +4134,7 @@
 <p>此致。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -4384,7 +4384,7 @@
 <p>我们 2.6 香港见。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -4614,7 +4614,7 @@
 <p>将来，如果本项目有不错的反响，我们会支持 pipx，uv，和 conda 环境。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -5159,7 +5159,7 @@
 <h1 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h1><p>所有对密码学安全有需求的 pow 操作<em>必须</em>考虑升级到 PHP 8.6 并切换到 sec 版本。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -5232,7 +5232,7 @@
 <p>全票通过，补丁已经在 PHP 8.6 落地。</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -5317,7 +5317,7 @@
 <p>The PHP language is alive forever, with all the passion, work and pure love our dear contributors put in. Thank you for reading and using PHP!</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
@@ -5768,7 +5768,7 @@
 <p>让我们去海边走一圈！</p>
 ]]></content>
       <categories>
-        <category>其他技术文章</category>
+        <category>技术文章</category>
       </categories>
   </entry>
   <entry>
