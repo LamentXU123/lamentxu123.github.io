@@ -5899,7 +5899,7 @@
       </categories>
   </entry>
   <entry>
-    <title>The New Way to Form a Relative Date/Time Internationally in PHP</title>
+    <title>New Relative Date and Time Formatting in PHP 8.7</title>
     <url>/posts/2026-12-10-intl-relative-date-time/</url>
     <content><![CDATA[<p>Every application with a notification feed ends up writing relative date&#x2F;time logic. What is it? Look around you. Let’s say it is 10 December and someone sends you a message on 9 December. Your message application shows “yesterday” to demonstrate the time that message was sent instead of the exact date. If that message was sent on 2 December, it will demonstrate “last week” instead. The same logic goes for months and years.</p>
 <p>Well, strings that represent a relative date&#x2F;time are useful. But isn’t that easy to implement (i.e. within 100 lines of code)? You see, English is not the only language in the world, and not every language is as easy to use as English when it comes to date&#x2F;time.</p>

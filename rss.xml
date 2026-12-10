@@ -9,7 +9,7 @@
     <generator>Hexo</generator>
     <atom:link href="https://lamentxu.top/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>The New Way to Form a Relative Date/Time Internationally in PHP</title>
+      <title>New Relative Date and Time Formatting in PHP 8.7</title>
       <link>https://lamentxu.top/posts/2026-12-10-intl-relative-date-time/</link>
       <description>
         &lt;p&gt;Every application with a notification feed ends up writing relative date/time logic. What is it? Look around you. Let’s say it is 10
