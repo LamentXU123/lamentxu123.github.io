@@ -132,7 +132,7 @@
 </div>
 
 <h1 id="DONE"><a href="#DONE" class="headerlink" title="DONE"></a>DONE</h1><p>对于我在 php-src（php 内核）里做的所有贡献，可以在 <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commits?author=LamentXU123">commit list</a> 里找到。</p>
-<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-11 00:48 CST）</p>
+<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-11 16:46 CST）</p>
 <h2 id="PHP-8-7-x"><a href="#PHP-8-7-x" class="headerlink" title="PHP 8.7.x"></a>PHP 8.7.x</h2><h3 id="RFC"><a href="#RFC" class="headerlink" title="RFC"></a>RFC</h3><ul>
 <li><input checked="" disabled="" type="checkbox"> 使 <code>ini_get_all</code> 函数大小写不敏感 (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25448">PR #25448</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/case_insensitive_ini_get_all">RFC</a>)</li>
 <li><input checked="" disabled="" type="checkbox"> 添加 <code>IntlRelativeDateTimeFormatter</code> 类，方便用户在 PHP 里用国际化的方式表示相对时间。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23514">PR #23514</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/reldateformatter">RFC</a>)</li>
@@ -184,6 +184,9 @@
 </ul>
 <h3 id="其他重大改动"><a href="#其他重大改动" class="headerlink" title="其他重大改动"></a>其他重大改动</h3><ul>
 <li>Zend 改进未知命名参数的报错。当传入的名称与唯一匹配的声明参数仅有 ASCII 字母大小写差异，且该参数尚未接收实参时，错误信息会提示正确的参数名。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25891">PR #25891</a>）</li>
+</ul>
+<h3 id="其他微小改动"><a href="#其他微小改动" class="headerlink" title="其他微小改动"></a>其他微小改动</h3><ul>
+<li>Zend 在关闭 <code>zend.multibyte</code> 时静默忽略 <code>declare(encoding=...)</code> 中的 <code>UTF-8</code>、<code>UTF8</code>、<code>ASCII</code> 和 <code>US-ASCII</code> 声明，匹配编码名称时不区分大小写。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/21585">PR #21585</a>）</li>
 </ul>
 <h3 id="性能优化"><a href="#性能优化" class="headerlink" title="性能优化"></a>性能优化</h3><ul>
 <li>ext&#x2F;opcache 的 SCCP 优化 <code>array_key_exists()</code>，让布尔键和整数值浮点键在编译期折叠为常量结果，减少运行时计算。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25436">PR #25436</a>, <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/6fe61c8">merge commit 6fe61c8</a>）</li>
@@ -290,7 +293,7 @@
 <li><code>setlocale()</code> 拒绝 <code>$locales</code> 中的 NUL 字节。同时，禁止在 <code>$locales</code> 参数后传入数组。若 <code>$locales</code> 本身为数组，则不允许在该数组参数后额外追加其他入参。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/22843">PR #22843</a>)</li>
 <li>ext&#x2F;gmp 对 <code>**</code>、<code>&lt;&lt;</code>、<code>&gt;&gt;</code> 中会损失精度的浮点数右操作数发出弃用警告。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/21945">PR #21945</a>)</li>
 </ul>
-<h3 id="其他微小改动"><a href="#其他微小改动" class="headerlink" title="其他微小改动"></a>其他微小改动</h3><ul>
+<h3 id="其他微小改动-1"><a href="#其他微小改动-1" class="headerlink" title="其他微小改动"></a>其他微小改动</h3><ul>
 <li>ext&#x2F;soap 在 <code>classmap</code> 选项校验中一致拒绝包含整数键的数组。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/22884">PR #22884</a>)</li>
 <li>ext&#x2F;intl 通过 intl 国际化扩展的错误处理机制，上报 <code>Collator</code> 排序比对过程中出现的 UTF-8 与 UTF-16 互相转换失败问题。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/22893">PR #22893</a>)</li>
 <li>ext&#x2F;intl 移除对 ICU IO 库的依赖。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/22891">PR #22891</a>)</li>
@@ -483,8 +486,6 @@
 <li><p>重写整个 <code>RecursiveArrayIterator</code> 的逻辑。目前该类会存储 bucket pointer。这是一种相当危险的行为（i.e. 导致静默的内存泄露），而且已经使 UAF 在任意版本中的存在。</p>
 </li>
 <li><p>OpenSSL 对于证书的处理用的是 libc 的 <code>mktime</code>，然后因为微软死了亲妈导致经典的 2038 问题，这个时间在 windows 系统上一旦超过 2038 年就会溢出。我们要重写这个实现避免使用微软的傻逼接口。</p>
-</li>
-<li><p><code>declare(encoding=...)</code> 在 encoding 为 ASCII 或 UTF-8 这种不是 multibyte 的编码方式时，在 <code>zend.multibyte=0</code> 时仍会导致关于 multibyte 的 warning 出现。</p>
 </li>
 </ul>
 <h2 id="RFC-2"><a href="#RFC-2" class="headerlink" title="RFC"></a>RFC</h2><ul>
