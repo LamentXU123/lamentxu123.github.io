@@ -132,7 +132,7 @@
 </div>
 
 <h1 id="DONE"><a href="#DONE" class="headerlink" title="DONE"></a>DONE</h1><p>对于我在 php-src（php 内核）里做的所有贡献，可以在 <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commits?author=LamentXU123">commit list</a> 里找到。</p>
-<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-12 20:32 CST）</p>
+<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-13 13:01 CST）</p>
 <h2 id="PHP-8-7-x"><a href="#PHP-8-7-x" class="headerlink" title="PHP 8.7.x"></a>PHP 8.7.x</h2><h3 id="RFC"><a href="#RFC" class="headerlink" title="RFC"></a>RFC</h3><ul>
 <li><input checked="" disabled="" type="checkbox"> 使 <code>ini_get_all</code> 函数大小写不敏感 (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25448">PR #25448</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/case_insensitive_ini_get_all">RFC</a>)</li>
 <li><input checked="" disabled="" type="checkbox"> 添加 <code>IntlRelativeDateTimeFormatter</code> 类，方便用户在 PHP 里用国际化的方式表示相对时间。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23514">PR #23514</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/reldateformatter">RFC</a>)</li>
@@ -188,6 +188,7 @@
 </ul>
 <h3 id="其他重大改动"><a href="#其他重大改动" class="headerlink" title="其他重大改动"></a>其他重大改动</h3><ul>
 <li>Zend 改进未知命名参数的报错。当传入的名称与唯一匹配的声明参数仅有 ASCII 字母大小写差异，且该参数尚未接收实参时，错误信息会提示正确的参数名。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25891">PR #25891</a>）</li>
+<li>ext&#x2F;standard 修复 <code>pack()</code> 对数值参数的校验。使用整数或浮点格式时，若参数无法转换为对应的数值类型，会抛出 <code>TypeError</code>。浮点格式仍接受 <code>INF</code> 和 <code>NAN</code> 浮点值，但会拒绝同名字符串。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23590">PR #23590</a>）</li>
 </ul>
 <h3 id="其他微小改动"><a href="#其他微小改动" class="headerlink" title="其他微小改动"></a>其他微小改动</h3><ul>
 <li>Zend 在关闭 <code>zend.multibyte</code> 时静默忽略 <code>declare(encoding=...)</code> 中的 <code>UTF-8</code>、<code>UTF8</code>、<code>ASCII</code> 和 <code>US-ASCII</code> 声明，匹配编码名称时不区分大小写。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/21585">PR #21585</a>）</li>
