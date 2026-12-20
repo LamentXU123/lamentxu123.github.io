@@ -133,7 +133,7 @@
 </div>
 
 <h1 id="DONE"><a href="#DONE" class="headerlink" title="DONE"></a>DONE</h1><p>对于我在 php-src（php 内核）里做的所有贡献，可以在 <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commits?author=LamentXU123">commit list</a> 里找到。</p>
-<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-20 02:48 CST）</p>
+<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-21 00:20 CST）</p>
 <h2 id="PHP-8-7-x"><a href="#PHP-8-7-x" class="headerlink" title="PHP 8.7.x"></a>PHP 8.7.x</h2><h3 id="RFC"><a href="#RFC" class="headerlink" title="RFC"></a>RFC</h3><ul>
 <li><input checked="" disabled="" type="checkbox"> 使 <code>ini_get_all</code> 函数大小写不敏感 (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25448">PR #25448</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/case_insensitive_ini_get_all">RFC</a>)</li>
 <li><input checked="" disabled="" type="checkbox"> 添加 <code>IntlRelativeDateTimeFormatter</code> 类，方便用户在 PHP 里用国际化的方式表示相对时间。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23514">PR #23514</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/reldateformatter">RFC</a>)</li>
@@ -205,6 +205,9 @@
 <li>ext&#x2F;standard <code>strcspn()</code> 和 <code>strpbrk()</code> 在单字符搜索且待搜索字符串较长时使用 <code>memchr()</code> 快速定位，减少逐字符扫描开销。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/24087">PR #24087</a>, <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/c33572a7eef54ad5abec3cf270a0d8734c0fb9ae">commit c33572a</a>）</li>
 <li>ext&#x2F;standard <code>str_replace()</code> 在查找字符串超过一个字节且与替换字符串长度不同时，复用计数阶段的首个匹配位置，跳过最后一个匹配之后的搜索，并在所有匹配连续相邻时直接定位后续匹配。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25851">PR #25851</a>, <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/423fd33be55fe3cb341ceef82f820b9ecbcf9974">commit 423fd33</a>）</li>
 <li>ext&#x2F;standard <code>array_key_last()</code> 从数组尾部逆向查找，找到首个有效元素便直接返回其键，省去定位尾部后再单独取键的开销。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/26257">PR #26257</a>, <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/f7cc4e55ff3e5f914e7ea6e1d7c72e4a57d410c2">commit f7cc4e5</a>）</li>
+<li>ext&#x2F;standard <code>chunk_split()</code> 在分隔符为空时直接返回原字符串，在分块长度等于输入长度时跳过分割循环。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/26379">PR #26379</a>）</li>
+<li>ext&#x2F;standard <code>ucwords()</code> 在分隔符为空时只检查首字节是否需要转为大写。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/26379">PR #26379</a>）</li>
+<li>ext&#x2F;standard <code>similar_text()</code> 在任一字符串为空时立即返回，找到覆盖整个较短字符串的匹配后提前结束搜索。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/26379">PR #26379</a>）</li>
 </ul>
 <h2 id="PHP-8-6-x"><a href="#PHP-8-6-x" class="headerlink" title="PHP 8.6.x"></a>PHP 8.6.x</h2><h3 id="RFC-1"><a href="#RFC-1" class="headerlink" title="RFC"></a>RFC</h3><ul>
 <li><input checked="" disabled="" type="checkbox"> <code>trim</code> &#x2F; <code>ltrim</code> &#x2F; <code>rtrim</code> &#x2F; <code>chop</code> 支持换页符。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/20788">PR #20788</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/trim_form_feed">RFC</a>, <a target="_blank" rel="noopener" href="https://php.watch/versions/8.6/trim-form-feed">PHP.WATCH</a>, <a href="https://lamentxu.top/posts/2026-08-17-trim-php/">blog</a>)</li>
