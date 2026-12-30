@@ -133,7 +133,7 @@
 </div>
 
 <h1 id="DONE"><a href="#DONE" class="headerlink" title="DONE"></a>DONE</h1><p>对于我在 php-src（php 内核）里做的所有贡献，可以在 <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commits?author=LamentXU123">commit list</a> 里找到。</p>
-<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-30 00:41 CST）</p>
+<p>以下是我对 PHP 做过或正在推进的<strong>用户可见行为</strong>变化（不包含重构）。（更新于 2026-12-31 00:38 CST）</p>
 <h2 id="PHP-8-7-x"><a href="#PHP-8-7-x" class="headerlink" title="PHP 8.7.x"></a>PHP 8.7.x</h2><h3 id="RFC"><a href="#RFC" class="headerlink" title="RFC"></a>RFC</h3><ul>
 <li><input checked="" disabled="" type="checkbox"> 使 <code>ini_get_all</code> 函数大小写不敏感 (<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25448">PR #25448</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/case_insensitive_ini_get_all">RFC</a>)</li>
 <li><input checked="" disabled="" type="checkbox"> 添加 <code>IntlRelativeDateTimeFormatter</code> 类，方便用户在 PHP 里用国际化的方式表示相对时间。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23514">PR #23514</a>, <a target="_blank" rel="noopener" href="https://wiki.php.net/rfc/reldateformatter">RFC</a>)</li>
@@ -363,6 +363,7 @@
 <li>ext&#x2F;phar 优化 Phar 目录流中的临时字符串处理。(<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/22374">PR #22374</a>)</li>
 </ul>
 <h2 id="PHP-8-5-x"><a href="#PHP-8-5-x" class="headerlink" title="PHP 8.5.x"></a>PHP 8.5.x</h2><h3 id="Bug-修复-2"><a href="#Bug-修复-2" class="headerlink" title="Bug 修复"></a>Bug 修复</h3><ul>
+<li>ext&#x2F;openssl 修复 32 位 Windows 上 PHP 和 OpenSSL 的 <code>time_t</code> 宽度不同，导致 <code>openssl_x509_parse()</code> 将证书有效期时间戳错误返回为 <code>-1</code> 的问题。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/26533">PR #26533</a>）</li>
 <li>Zend 修复 VM 生成器在关闭操作码特化时读取未定义变量的问题，并为 TAILCALL 模式下的未定义操作码生成正确的空处理器。（<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/25579">PR #25579</a>）</li>
 <li>ext&#x2F;intl 修复使用低于 58 的 ICU 版本并启用 <code>-Werror</code> 时，<code>Spoofchecker</code> 因未使用变量导致的构建失败。（从 PHP 8.4 合并上来；<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/26464">PR #26464</a>）</li>
 <li>ext&#x2F;curl 保持回调接收者和闭包在回调执行完成前存活，允许 cURL 回调替换或清除自身，避免过早释放对象。（从 PHP 8.4 合并上来；<a target="_blank" rel="noopener" href="https://github.com/php/php-src/pull/23863">PR #23863</a>, <a target="_blank" rel="noopener" href="https://github.com/php/php-src/commit/9e7117f20f506c4b1022561e4ddb3d2cb6b42d8d">commit 9e7117f</a>）</li>
